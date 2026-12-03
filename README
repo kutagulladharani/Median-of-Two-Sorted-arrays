@@ -1,0 +1,52 @@
+Median of Two Sorted Arrays – Java
+Problem Statement
+
+Given two sorted arrays nums1 and nums2 of sizes m and n, return the median of the two sorted arrays.
+
+The overall run time complexity should be O(log(m+n)) or better.
+
+Approach
+Binary Search
+Partition-based technique
+Always perform binary search on the smaller array.
+Find the correct partition in both arrays.
+Calculate the median using the partition elements.
+Complexity Analysis
+Time Complexity: O(log(min(m, n)))
+Space Complexity: O(1)
+Example
+
+Input:
+
+text
+nums1 = [1, 3]
+nums2 = [2]
+
+
+Output:
+
+text
+2.0
+
+
+Explanation:
+
+The merged sorted array is [1, 2, 3].
+
+The median is 2.0.
+
+Language
+
+Java
+
+Topic
+Binary Search
+Arrays
+Divide and Conquer
+Platform
+
+LeetCode – Problem 4
+
+Author
+
+Java DSA Practice
